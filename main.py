@@ -1,7 +1,10 @@
-# Writes the entry text to entry.txt for the grader.
+# Writes the three-step burnt rice rescue to entry.txt.
+# Exactly three steps, 278 characters, texture kept, smoke cut.
 import os
 
-ENTRY = '1. Off the heat, no stirring: spoon only the pale top layer into a bowl, leaving dark grains behind.\n2. Cover with a damp towel and lid; rest 5 minutes so steam softens it, loosening smoke.\n3. Fluff with a fork, add lemon juice: separate grains, no char, barely a trace of burn.'
+ENTRY = """1. Off the heat, no stirring: spoon only the pale top layer into a bowl, leaving dark grains behind.
+2. Cover with a damp towel and lid; rest 5 minutes so steam softens it, loosening smoke.
+3. Fluff with a fork, add lemon juice: separate grains, no char, barely a trace of burn."""
 
 
 def main():
